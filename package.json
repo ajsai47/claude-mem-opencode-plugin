@@ -1,6 +1,6 @@
 {
   "name": "claude-mem-opencode-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Claude-Mem memory plugin for opencode (V2 Effect plugin API): passive capture, supersede-safe project memory, deterministic digest injection, and wiring for the official claude-mem MCP server.",
   "homepage": "https://github.com/thedotmack/claude-mem",
   "repository": {
@@ -9,6 +9,7 @@
   },
   "type": "module",
   "exports": {
+    ".": "./src/server.js",
     "./server": "./src/server.js",
     "./memory-core": "./src/memory-core.js"
   },
@@ -23,5 +24,9 @@
   "peerDependencies": {
     "effect": "^4.0.0"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "main": "./src/server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  }
 }
