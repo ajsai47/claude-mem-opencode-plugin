@@ -1,6 +1,6 @@
 # Claude-Mem Plugin for opencode
 
-A native opencode **V2 Effect plugin** (`@opencode/plugin/effect/plugin` `define({ id, effect })`, default export from the package root and `./server` entrypoint — the exact contract enforced by `packages/core/src/plugin/module.ts` in `anomalyco/opencode`) that adds automatic, project-scoped, supersede-safe cross-session memory.
+A native opencode **V2 Effect plugin** (`@opencode/plugin/effect/plugin` `define({ id, effect })`, default export from the package root and `./server` entrypoint — the exact contract enforced by `packages/core/src/plugin/module.ts` in `anomalyco/opencode`) that adds [Claude-Mem](https://github.com/thedotmack/claude-mem) automatic, project-scoped, supersede-safe cross-session memory.
 
 ## Prerequisites
 
